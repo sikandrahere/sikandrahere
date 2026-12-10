@@ -52,11 +52,3 @@
 
 > **Links:** [Live App](https://candex-frontend.vercel.app) &nbsp;•&nbsp; [Backend Repo (`candex-backend`)](https://github.com/sikandrahere/candex-backend) &nbsp;•&nbsp; [Frontend Repo (`candex-frontend`)](https://github.com/sikandrahere/candex-frontend)
 
----
-
-## GitHub Activity
-
-<div align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=sikandrahere&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=6366f1&icon_color=22d3ee&text_color=cbd5e1" alt="Sikandra GitHub Stats" />
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sikandrahere&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=6366f1&text_color=cbd5e1" alt="Top Languages" />
-</div>
