@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Typing Header -->
-<a href="https://candex-frontend.vercel.app">
+<a href="https://ckndr-candex.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Sikandra+Singh+(CKNDR)+%F0%9F%91%8B;Full+Stack+%26+Generative+AI+Engineer;Node.js+%E2%80%A2+Next.js+%E2%80%A2+LangGraph+%E2%80%A2+BullMQ;Creator+of+Candex+AI+SaaS" alt="Typing SVG" />
 </a>
 
@@ -17,7 +17,7 @@
   <a href="mailto:sikandrahere@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://candex-frontend.vercel.app">
+  <a href="https://ckndr-candex.vercel.app">
     <img src="https://img.shields.io/badge/Candex_Live_SaaS-06B6D4?style=for-the-badge&logo=rocket&logoColor=white" alt="Candex Live SaaS" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=sikandrahere&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="Profile Views" />
@@ -50,5 +50,5 @@
 - **ATS Resume Studio &amp; Real-Time Workspace**: BlockNote rich editing, Original vs Tailored diffs, live ATS scoring, lightweight **PDFKit &amp; DOCX** exports across 3 templates, **BullMQ + Redis** async queues, **Socket.IO** live progress sync, **Apollo GraphQL** stats, and **Telegram + Brevo** alerts.
 - **Candex 1-Click Chrome Extension (Manifest V3)**: Imports active job listings directly from LinkedIn, Naukri, Indeed, and Wellfound with zero IP blocks and auto-fills application forms from the Master Resume.
 
-> **Links:** [Live App](https://candex-frontend.vercel.app) &nbsp;•&nbsp; [Backend Repo (`candex-backend`)](https://github.com/sikandrahere/candex-backend) &nbsp;•&nbsp; [Frontend Repo (`candex-frontend`)](https://github.com/sikandrahere/candex-frontend)
+> **Links:** [Live App](https://ckndr-candex.vercel.app) &nbsp;•&nbsp; [Backend Repo (`candex-backend`)](https://github.com/sikandrahere/candex-backend) &nbsp;•&nbsp; [Frontend Repo (`candex-frontend`)](https://github.com/sikandrahere/candex-frontend)
 
